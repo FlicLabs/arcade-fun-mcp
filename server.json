@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FlicLabs/arcade-fun",
+  "title": "Arcade.fun — Browser Game Studio, Templates, Assets & Publish MCP",
+  "description": "Build, validate, remix & publish browser games with 16 open templates, 12 handbooks & asset tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://arcade.fun",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/arcade-fun-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/arcade-fun-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/FlicLabs/arcade-fun-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arcade.fun/mcp"
+    }
+  ]
+}

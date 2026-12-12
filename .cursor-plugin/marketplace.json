@@ -1,0 +1,17 @@
+{
+  "name": "arcade-fun",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@arcade.fun"
+  },
+  "metadata": {
+    "description": "Official Arcade.fun Cursor plugin marketplace: Build, validate, remix & publish browser games with 16 open templates, 12 handbooks & asset tools."
+  },
+  "plugins": [
+    {
+      "name": "arcade-fun",
+      "source": ".",
+      "description": "Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "arcade-fun",
+  "displayName": "Arcade.fun",
+  "version": "1.0.0",
+  "description": "Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.",
+  "author": {
+    "name": "Arcade.fun",
+    "email": "hello@arcade.fun"
+  },
+  "publisher": "FlicLabs",
+  "homepage": "https://arcade.fun",
+  "repository": "https://github.com/FlicLabs/arcade-fun-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "developer-tools",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "gamedev",
+    "html5-games",
+    "browser-games",
+    "webgl",
+    "threejs",
+    "game-assets",
+    "arcade",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "gamedev",
+    "html5-games",
+    "browser-games"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

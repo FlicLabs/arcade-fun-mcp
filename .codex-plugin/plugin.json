@@ -1,0 +1,48 @@
+{
+  "name": "arcade-fun",
+  "version": "1.0.0",
+  "description": "Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.",
+  "author": {
+    "name": "Arcade.fun",
+    "url": "https://arcade.fun"
+  },
+  "homepage": "https://arcade.fun",
+  "repository": "https://github.com/FlicLabs/arcade-fun-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "gamedev",
+    "html5-games",
+    "browser-games",
+    "webgl",
+    "threejs",
+    "game-assets",
+    "arcade",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Arcade.fun",
+    "shortDescription": "Build, validate, remix & publish HTML5/3D browser games",
+    "longDescription": "Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.",
+    "developerName": "Arcade.fun",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://arcade.fun",
+    "supportURL": "https://arcade.fun/llms.txt",
+    "privacyPolicyURL": "https://arcade.fun/privacy",
+    "defaultPrompt": [
+      "Read the Arcade.fun guide, list the 16 playable HTML5/3D game templates, and pick a starter to remix.",
+      "Search openly licensed sprites and sound effects on Arcade.fun and validate my game build for zero-CDN rules.",
+      "List approved playable experiences on Arcade.fun and inspect open pull requests for a remixable game."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#E11D48"
+  }
+}

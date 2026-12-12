@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arcade-fun": {
+      "type": "http",
+      "url": "https://arcade.fun/mcp"
+    }
+  }
+}

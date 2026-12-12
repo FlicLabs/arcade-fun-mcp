@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arcade-fun",
+  "version": "1.0.0",
+  "description": "Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.",
+  "author": {
+    "name": "Arcade.fun",
+    "email": "hello@arcade.fun",
+    "url": "https://arcade.fun"
+  },
+  "homepage": "https://arcade.fun",
+  "repository": "https://github.com/FlicLabs/arcade-fun-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "gamedev",
+    "html5-games",
+    "browser-games",
+    "webgl",
+    "threejs",
+    "game-assets",
+    "arcade",
+    "streamable-http"
+  ]
+}
