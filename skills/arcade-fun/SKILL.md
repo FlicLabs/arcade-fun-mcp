@@ -1,17 +1,17 @@
 ---
 name: arcade-fun
 description: >-
-  Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.
+  Build and test browser games, then submit them for review with the creator’s approval.
 license: MIT
 compatibility: Streamable HTTP MCP client (https://arcade.fun/mcp)
 metadata:
   author: FlicLabs / Arcade.fun
-  version: "1.0.0"
+  version: "1.1.0"
   homepage: https://arcade.fun
   repository: https://github.com/FlicLabs/arcade-fun-mcp
 ---
 
-# Arcade.fun MCP Server (`arcade.fun` v2.1.0)
+# Arcade.fun MCP Server (`arcade.fun` v2.2.1)
 
 Use this skill whenever the user needs capabilities provided by **Arcade.fun** via its live Streamable HTTP Model Context Protocol (MCP) server.
 
@@ -27,10 +27,20 @@ Authentication: **No account or API key required** to connect; resource-creating
 claude mcp add --transport http arcade-fun https://arcade.fun/mcp
 ```
 
-## 2. Live MCP Tools (32 Verified Tools)
+Use a client that keeps tool results private. Browse game elements with `list_elements`. Use `make_game` for editable files and a Studio link without publishing or spending credits. Anyone with the link can see the settings.
+
+`validate_game` sends source files to Arcade. `check_build` sends the package. Neither creates a listing.
+
+After the creator approves publication and accepts the terms, call `create_experience`, save the returned manage key securely and use it with `upload_build`. Keep the key and Studio link out of shared chats, logs and source control. Announce a version only when `experience_status` marks it `approved`.
+
+MCP uploads use server-generated logos or your artwork. Free listings need no wallet or coin.
+
+## 2. Live MCP Tools (34 Verified Tools)
 
 | Tool | Parameters (`*` required) | Description |
 | --- | --- | --- |
+| `list_elements` | — | Browse play styles, characters, worlds and positions. |
+| `make_game` | `mode`, `world`, `hero`, `pace`, `goal`, `lives`, `trail`, `sound`, `shield`, `route` | Get editable files and a Studio link without publishing or spending credits. |
 | `guide` | `sections` | Read this first. What a build must be, how to start from a working game, how to add licensed assets, how to check a build and how to publish. Pass `sections` to get only some. |
 | `list_starters` | *(none)* | Complete working games to start from, MIT licensed. Needs no credentials. |
 | `get_starter` | `starter`* | Every file of one starter, as {path: text}. Write them to disk and you have a running game. |

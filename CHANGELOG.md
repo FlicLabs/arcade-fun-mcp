@@ -2,6 +2,14 @@
 
 All notable changes to `FlicLabs/arcade-fun-mcp` are documented in this file.
 
+## [1.1.0] - 2026-12-18
+
+Arcade.fun 2.2.1 · 34 tools
+
+Browse game elements with `list_elements`. Use `make_game` for editable files and a Studio link without publishing or spending credits.
+
+MCP uploads use server-generated logos or your artwork. Free listings need no wallet or coin.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added

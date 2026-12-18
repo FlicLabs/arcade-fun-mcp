@@ -2,15 +2,25 @@
 
 [![FlicLabs/arcade-fun-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/arcade-fun-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/arcade-fun-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-arcade--fun--mcp-111827)](https://skills.sh/fliclabs/arcade-fun-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Farcade-fun-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=arcade-fun) [![Validate Manifests & Skills](https://github.com/FlicLabs/arcade-fun-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/arcade-fun-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.
+Build and test browser games, then submit them for review with the creator’s approval.
 
 - **Remote MCP Endpoint:** `https://arcade.fun/mcp`
-- **Live Server Info:** `arcade.fun` `v2.1.0` (32 verified live tools)
+- **Live Server Info:** `arcade.fun` `v2.2.1` (34 verified live tools)
 - **Official MCP Registry:** `io.github.FlicLabs/arcade-fun`
 - **Website & Documentation:** [https://arcade.fun](https://arcade.fun)
 - **Privacy & Security:** [https://arcade.fun/privacy](https://arcade.fun/privacy) · [SECURITY.md](./SECURITY.md)
 
 ---
+
+## Before you upload
+
+Use a client that keeps tool results private. Browse game elements with `list_elements`. Use `make_game` for editable files and a Studio link without publishing or spending credits. Anyone with the link can see the settings.
+
+`validate_game` sends source files to Arcade. `check_build` sends the package. Neither creates a listing.
+
+After the creator approves publication and accepts the terms, call `create_experience`, save the returned manage key securely and use it with `upload_build`. Keep the key and Studio link out of shared chats, logs and source control. Announce a version only when `experience_status` marks it `approved`.
+
+MCP uploads use server-generated logos or your artwork. Free listings need no wallet or coin.
 
 ## Install as a Plugin or Agent Skill
 
@@ -197,12 +207,14 @@ Add to `~/.gemini/config/mcp_config.json`:
 
 ---
 
-## Verified Live MCP Tools (32 Tools)
+## Verified Live MCP Tools (34 Tools)
 
-Documented directly from live `POST https://arcade.fun/mcp` JSON-RPC `tools/list` (`arcade.fun` v2.1.0):
+Documented directly from live `POST https://arcade.fun/mcp` JSON-RPC `tools/list` (`arcade.fun` v2.2.1):
 
 | Tool | Parameters (`*` required) | Description |
 | --- | --- | --- |
+| `list_elements` | — | Browse play styles, characters, worlds and positions. |
+| `make_game` | `mode`, `world`, `hero`, `pace`, `goal`, `lives`, `trail`, `sound`, `shield`, `route` | Get editable files and a Studio link without publishing or spending credits. |
 | `guide` | `sections` | Read this first. What a build must be, how to start from a working game, how to add licensed assets, how to check a build and how to publish. Pass `sections` to get only some. |
 | `list_starters` | *(none)* | Complete working games to start from, MIT licensed. Needs no credentials. |
 | `get_starter` | `starter`* | Every file of one starter, as {path: text}. Write them to disk and you have a running game. |

@@ -8,14 +8,14 @@
   },
   "metadata": {
     "description": "Official Arcade.fun Claude Code plugin marketplace: Build, validate, remix & publish browser games with 16 open templates, 12 handbooks & asset tools.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "arcade-fun",
       "source": "./",
-      "description": "Streamable HTTP MCP server for Arcade.fun (arcade.fun v2.1.0, 32 live tools): fetch MIT starters and 16 Apache-2.0 HTML5/3D/9:16 game templates, read 12 game engineering handbooks, import openly licensed 3D/sprite/audio assets, run deterministic QA checks, publish playable browser games, and open or review game build pull requests.",
-      "version": "1.0.0",
+      "description": "Build and test browser games, then submit them for review with the creator’s approval.",
+      "version": "1.1.0",
       "author": {
         "name": "Arcade.fun",
         "email": "hello@arcade.fun",
