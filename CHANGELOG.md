@@ -2,6 +2,18 @@
 
 All notable changes to `FlicLabs/arcade-fun-mcp` are documented in this file.
 
+## [1.1.1] - 2026-12-18
+
+### Added
+- Automated offline manifest, registry schema, icon, and Skill/README parity test suite (`tests/test_manifests.py`, `scripts/audit_arcade_mcp.py --offline`).
+- Automated live MCP contract, 17-template audit, 12-handbook parity, adversarial sandbox/XSS/CSP regression, and viral Play & Remix share-link test suite (`tests/test_templates_and_mcp_live.py`, `scripts/audit_arcade_mcp.py --live`).
+- Full 17-template Play & Remix deep-link catalog (`/create?template=<id>`, `/create?remix=<id>`, `/create?starter=<id>`, `/play/<slug>`) in `README.md` and `skills/arcade-fun/SKILL.md`.
+
+### Changed
+- Updated all manifest and documentation references from 16 to 17 verified Apache-2.0 open templates to match live `list_templates`.
+- Completed all 34 live MCP tool parameter signatures (`*` required fields) and full un-truncated descriptions in `README.md` and `skills/arcade-fun/SKILL.md`.
+- Expanded `SECURITY.md` with sandbox origin isolation (`games.rcade.fun`), `SDK_GAME_CSP`, archive upload checks, and MCP rate-limit documentation.
+
 ## [1.1.0] - 2026-12-18
 
 Arcade.fun 2.2.1 · 34 tools
