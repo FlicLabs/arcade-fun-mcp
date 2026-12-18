@@ -7,15 +7,15 @@
     "url": "https://arcade.fun"
   },
   "metadata": {
-    "description": "Official Arcade.fun Claude Code plugin marketplace: Build, validate, remix & publish browser games with 16 open templates, 12 handbooks & asset tools.",
-    "version": "1.1.0"
+    "description": "Official Arcade.fun Claude Code plugin marketplace: Build, validate, remix & publish browser games with 17 open templates, 12 handbooks & asset tools.",
+    "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "arcade-fun",
       "source": "./",
       "description": "Build and test browser games, then submit them for review with the creator’s approval.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Arcade.fun",
         "email": "hello@arcade.fun",
